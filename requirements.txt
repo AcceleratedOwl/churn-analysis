@@ -1,0 +1,28 @@
+# ML Churn Prediction Project Dependencies
+# Python 3.9-3.11 compatible
+
+# Data manipulation and analysis
+pandas>=1.5.0,<2.0.0  # Data manipulation and analysis
+numpy>=1.23.0,<2.0.0  # Numerical computing
+
+# Visualization
+matplotlib>=3.6.0,<4.0.0  # Plotting and visualization
+seaborn>=0.12.0,<1.0.0  # Statistical data visualization
+
+# Machine Learning
+scikit-learn>=1.2.0,<2.0.0  # Core ML algorithms and utilities
+imbalanced-learn>=0.10.0,<1.0.0  # Handling imbalanced datasets (SMOTE, etc.)
+xgboost>=1.7.0,<2.0.0  # Gradient boosting framework
+
+# Model interpretability
+shap>=0.42.0,<1.0.0  # SHAP values for model explanation
+
+# Web API
+flask>=2.3.0,<3.0.0  # Web framework for API deployment
+
+# Utilities
+joblib>=1.2.0,<2.0.0  # Model serialization and parallel processing
+
+# Jupyter notebook support
+jupyter>=1.0.0,<2.0.0  # Jupyter notebook environment
+ipykernel>=6.0.0  # Jupyter kernel

@@ -1,0 +1,23 @@
+{
+  "model_type": "XGBClassifier",
+  "training_date": "2025-11-15T18:29:24.014525",
+  "hyperparameters": {
+    "colsample_bytree": 0.8,
+    "learning_rate": 0.01,
+    "max_depth": 3,
+    "min_child_weight": 1,
+    "n_estimators": 100,
+    "subsample": 0.8
+  },
+  "performance_metrics": {
+    "roc_auc": 0.8444523105540055,
+    "accuracy": 0.815,
+    "precision": 0.5355086372360844,
+    "recall": 0.6855036855036855,
+    "f1_score": 0.6012931034482759
+  },
+  "feature_count": 15,
+  "training_samples": 12740,
+  "test_samples": 2000,
+  "resampling_strategy": "SMOTE"
+}
